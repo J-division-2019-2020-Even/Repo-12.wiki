@@ -1,5 +1,7 @@
 **Need statement** Annapoorna catering services wants an automatic food catering bot for a wedding function due to shortage of labour.
-## Questions And Answers         
+
+## 1.1 Questions And Answer   
+      
 |Sl.No|Questions|Answers|Objective/Function/Constraint|
 |-----|---------|-------|-----------------------------|
 | 1 | Should the machine be automatic? | The machine should be semi automatic | Objective |
@@ -14,7 +16,17 @@
 | 10 | What kind of item it should carry? | Sweets | Objective |
 | 11 |  Should it carry different sweets? | Yes. Atleast 2 types of sweets | Objective |
 
-## Identifying Client's objectives 
+## 1.2 Basic survey and requirements
+
+|Sl.No|Observation from surveys|Requirements|
+|-----|------------------------|------------|
+|1|Weight of machine|It should be light-weight and transportable|
+|2|Cost|Machine should be built with budget not exceeding Rs.4000|
+|3|Materials used|Materials used to build should be hygienic and light weight|
+
+## 1.3 Identifying Client's objectives 
+
+_Step1_:Prepare a list of design objectives
 
 |Sl.No | Objectives |
 |------|------------|
@@ -23,16 +35,26 @@
 | 3 | Machine should be hygenic|
 | 4 | Machine should be portable|
 
-### Functions
+_Problem definition version 1.1_:Design a semi_automatic sweet serving machine, which is able to do accurate and hyegienic catering process.It should be portable and user-friendly.
+
+## 1.4 Establish Functions
+
+_Step 2_:Prepare a list of design functions
  
 |Sl.No | Functions|
 |------|------------|
 | 1 |Machine should serve the sweets|
 | 2 | Should serve accurately|
-| 3 |  Should indicate the no of pieces required by user |
+| 3 | Should indicate the no of pieces required by user |
 | 4 | Should detect the no of pieces |
+| 5 | Should indicate that process has been completed to the user |
+| 6 | Should detect a plate or a bowl|
 
-#### Constraints
+_Problem definition version 1.2:_ Design a semi_automatic sweet serving machine, which is able to do accurate and hyegienic catering process.It should be portable and user-friendly.Machine should be indicate to the user that the process has been completed.It should not serve if a plate has not been detected.
+
+## 1.5 Identify Constraints
+
+_Step 3_:Prepare a list of design constraints
 
 |Sl.No | Constraints|
 |------|------------|
@@ -42,10 +64,9 @@
 | 4 | Machine should serve 1 piece at a time|
 | 5 | Machine should be made of cheap material |
 | 6 | Machine cost should be Rs.4000|
+| 7 |Machine should work for 3 hours continuously|
 
-#### Problem definition 
+_Problem definition version 1.3:_ Design a semi_automatic sweet serving machine, which is able to do accurate and hyegienic catering process.It should be portable and user-friendly.Machine should be indicate to the user that the process has been completed.It should not serve if a plate has not been detected.Machine should not occupy a space more than 2x1 ft, should be able to serve atleast 10 pieces per minute. Budget should not exceed Rs.4000 and it should work for 3 hours continuously.
 
-Design a semi-automatic catering bot machine which should be portable,hygenic & user friendly.It should be able to
-serve sweets accurately & able to indicate the no of pieces required by the user.It's dimensions should be of 2x1 ft & should be of less weight(3-4 kgs). It should serve atleast 10 pieces/min & one piece at a time. It should be made of cheap material which would cost of Rs.4000. 
 
 
