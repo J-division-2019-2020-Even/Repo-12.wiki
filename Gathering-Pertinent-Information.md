@@ -6,7 +6,7 @@ Before you can go further in the design process, you need to collect all the inf
 
 2.	What are the existing solutions to the problem?
 
--       Some of the restaurants are using robots. A web page is used to display the menu for guests. According to the requirements, order system includes three parts-ordering module, menu analysis module and management module. Robot arrives at the location of table, screen in the robot shows the menu. Guests could choose the food they want by clicking the food's icon. After they submit, orders will be analysed by the program and served by the robot.
+      Some of the restaurants are using robots. A web page is used to display the menu for guests. According to the requirements, order system includes three parts-ordering module, menu analysis module and management module. Robot arrives at the location of table, screen in the robot shows the menu. Guests could choose the food they want by clicking the food's icon. After they submit, orders will be analysed by the program and served by the robot.
         
 3.	Have you gone through any DIY projects?
 −	Refer to below portals/websites or any other such portals. Find at least 15 webpages related to your project.
