@@ -10,7 +10,7 @@
 
 1. Storage unit
 2. Sensing unit
-3. Input unit
+3. User's input
 4. Dispensing unit
 
 
