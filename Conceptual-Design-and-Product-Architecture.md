@@ -6,6 +6,7 @@
 |3|Accepting user's Choice|
 |4|Accepting user's quantity|
 |5|Dispense the item|
+|6|Indicate process completion|
 
 # Function Tree
 
@@ -27,7 +28,7 @@
 |S.No|Functions|Mean 1|Mean 2|Mean 3|
 |----|---------|------|------|------|
 |1|Storage|Steel containers|Fibre containers|Cardboard compartments|
-|2|Sensing plate|Infrared sensor|Proximity sensor|Ultrasonic sensor|
+|2|Sensing plate|Infrared sensor````|Proximity sensor|Ultrasonic sensor|
 |3|User Input|Voice detection|Keypad|Touch screen|
 |4|Dispensing|Conveyor belt|Dropping |Robotic arm|
 |5|Process completion indication|Buzzer|LED indicator|LCD screen display|
