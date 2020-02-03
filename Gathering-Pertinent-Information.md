@@ -19,6 +19,11 @@ https://www.youtube.com/watch?v=lxbpT10cqws
 Converts electrical energy to mechanical energy. 
 
 Reference: https://www.youtube.com/watch?v=07GhhJvP2OQ
+### 3.IR Sensor Module
+![](https://5.imimg.com/data5/PH/XF/MY-45321773/ir-sensor-module-for-arduino-2f-rasberry-pi-500x500.jpg)
+
+Can measure the heat of an object as well as detects the motion
+Reference:
 
 ### Table 1 Information Collected by various sources
 
