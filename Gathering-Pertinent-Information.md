@@ -1,10 +1,16 @@
 # •	Gathering Pertinent Information 
 ## Need Statement
+ Annapoorna catering services wants an automatic food catering bot for a wedding function due to shortage of labour.
 
 
 ## Introduction
 ### What is catering?
 *The provision of food and drink at a social event or other gathering.
+![](https://media.timeout.com/images/105235601/630/472/image.jpg)
+
+###  DIY project
+https://www.youtube.com/watch?v=lxbpT10cqws
+
 
 ### Table 1 Information Collected by various sources
 
