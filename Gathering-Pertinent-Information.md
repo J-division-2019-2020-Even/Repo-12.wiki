@@ -11,6 +11,14 @@
 ###  DIY project
 https://www.youtube.com/watch?v=lxbpT10cqws
 
+## Components
+### 1.Stepper Motor
+![](https://rukminim1.flixcart.com/image/704/704/jdj4k280/learning-toy/g/y/s/stepper-motor-5v-robocraze-original-imaf28g3ce6xysar.jpeg?q=70)
+
+
+Converts electrical energy to mechanical energy. 
+
+Reference: https://www.youtube.com/watch?v=07GhhJvP2OQ
 
 ### Table 1 Information Collected by various sources
 
