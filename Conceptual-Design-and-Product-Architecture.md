@@ -28,7 +28,7 @@
 |S.No|Functions|Mean 1|Mean 2|Mean 3|
 |----|---------|------|------|------|
 |1|Storage|Steel containers|Fibre containers|Cardboard compartments|
-|2|Sensing plate|Infrared sensor````|Proximity sensor|Ultrasonic sensor|
+|2|Sensing plate|Infrared sensor![](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiv-qTm97XnAhWYyzgGHfhuDT8QMwilASgBMAE&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Fir-sensor-module-for-arduino-rasberry-pi-16016512830.html&psig=AOvVaw0YrCsApvPGl-9sM46kxKXR&ust=1580838322464648&ictx=3&uact=3)|Proximity sensor|Ultrasonic sensor|
 |3|User Input|Voice detection|Keypad|Touch screen|
 |4|Dispensing|Conveyor belt|Dropping |Robotic arm|
 |5|Process completion indication|Buzzer|LED indicator|LCD screen display|
