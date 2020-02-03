@@ -31,8 +31,29 @@
 |- Score|   |4|0|5|6|
 |Total|   |23|0|14|30|
 
-The Best Concepted Selected is:-4
-
+# Justification
+|Concepts|Objectives|Score given|Justification|
+|-|-|-|-|
+|Concept 1|Semi-automatic|+|
+|  |Hygenic|+|
+||Portability|+|
+|| User Friendly|+|
+||Cost|-|
+|Concept 2|Semi-automatic|Datum|
+|  |Hygenic|Datum|
+||Portability|Datum|
+|| User Friendly|Datum|
+| |Cost|Datum|
+|Concept 3|Semi-automatic|0|
+|  |Hygenic|+|
+||Portability|+|
+|| User Friendly|-|
+||Cost|+|
+|Concept 4|Semi-automatic|++|
+|  |Hygenic|+|
+||Portability|-|
+|| User Friendly|+|
+||Cost|++|
 ## Selected Design
 ![](https://github.com/J-division-2019-2020-Even/Repo-12/blob/master/concept%204.jpg)
 
