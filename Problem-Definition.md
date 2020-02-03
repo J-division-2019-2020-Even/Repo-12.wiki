@@ -69,34 +69,3 @@ _Step 3_:Prepare a list of design constraints
 
 _Problem definition version 1.3:_ Design a semi_automatic sweet serving machine, which is able to do accurate and hyegienic catering process.It should be portable and user-friendly.Machine should be indicate to the user that the process has been completed.It should not serve if a plate has not been detected.Machine should not occupy a space more than 2x1 ft, should be able to serve atleast 10 pieces per minute. Budget should not exceed Rs.4000 and it should work for 3 hours continuously.
 
-# Establishing Functions
-|SL.No|Functions|
-|-|-|
-|1|Storing Food|
-|2|Sensing Plates|
-|3|Accepting user's Choice|
-|4|Accepting user's quantity|
-|5|Dispense the item|
-
-# Function Tree
-
-![](https://github.com/J-division-2019-2020-Even/Repo-12/blob/master/Function%20Tree.png)
-
-# Function Clustering
-
-![](https://github.com/J-division-2019-2020-Even/Repo-12/blob/master/Functio%20Clustering.png)
-
-# Sub-systems
-
-1. Storage unit
-2. Sensing unit
-3. User's input
-4. Dispensing unit
-
-
-
-
-
-
-
-
