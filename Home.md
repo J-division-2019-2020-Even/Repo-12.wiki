@@ -1,1 +1,0 @@
-![](https://github.com/J-division-2019-2020-Even/Repo-12/blob/master/IMG_20200203_180546.jpg)
