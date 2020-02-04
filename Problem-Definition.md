@@ -12,7 +12,7 @@
 | 5 | Should the machine be fixed or portable? | portable | Objective |
 | 6 | Should the machine be user friendly? | Yes | Objective |
 | 7 | What should be the budget of the machine? |Rs.4000 | Constraint |
-| 8 | What should be the size of bot? |2x1 ft|Constraint|
+| 8 | What should be the size of bot? |2x2 ft|Constraint|
 | 9 | What should be the max weight? | 3-4 kgs | Constraint |
 | 10 | What kind of item it should carry? | Sweets | Objective |
 | 11 |  Should it carry different sweets? | Yes. Atleast 2 types of sweets | Objective |
