@@ -8,10 +8,14 @@
 *The provision of food and drink at a social event or other gathering.
 ![](https://media.timeout.com/images/105235601/630/472/image.jpg)
 
-###  DIY project
+1.What kind of information are to be searched?
+-Search through internet,youtube videos,existing products.
+
+
+2. Have you gone through any DIY projects?
 https://www.youtube.com/watch?v=lxbpT10cqws
 
-## Components
+3.What all components and sub-components are needed for your project?
 ### 1.Stepper Motor
 ![](https://www.silverlineelectronics.in/pub/media/catalog/product/cache/e4d64343b1bc593f1c5348fe05efa4a6/s/-/s-l1600.jpg)
 
@@ -32,6 +36,8 @@ It controls circuit by a low power signal or when circuit must be controlled by 
 
 Reference:-https://www.youtube.com/watch?v=EclIomn_3dI
 
-### Table 1 Information Collected by various sources
+
+
+
 
 
