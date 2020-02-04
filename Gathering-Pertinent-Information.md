@@ -45,6 +45,11 @@ To transport products either in straight line or in elevation.
 To convert electrical energy to mechanical energy
 
 
+### 6. Servo motor
+![](https://i.ytimg.com/vi/LXURLvga8bQ/maxresdefault.jpg)
+ It allows precise control of angular poisition,velocity and accleration
+
+
 
 
 
