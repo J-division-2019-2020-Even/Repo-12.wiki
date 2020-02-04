@@ -34,6 +34,16 @@ Reference: https://www.youtube.com/watch?v=nF8z7RcEulk
 It controls circuit by a low power signal or when circuit must be controlled by one signal.
 Reference:-https://www.youtube.com/watch?v=EclIomn_3dI
 
+### 4.Conveyer belt
+![](https://cdn4.vectorstock.com/i/1000x1000/81/43/conveyor-belt-on-white-vector-7608143.jpg)
+
+To transport products either in straight line or in elevation.
+
+### 5.DC Motor
+![](https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg)
+
+To convert electrical energy to mechanical energy
+
 
 
 
