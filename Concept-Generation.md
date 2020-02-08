@@ -55,6 +55,6 @@
 || User Friendly|+|Dispenses sweets efficiently and indicates process completion|
 ||Cost|++|It is cost-effective|
 ## Selected Design
-![](https://github.com/J-division-2019-2020-Even/Repo-12/blob/master/concept%204.jpg)
+![](https://github.com/J-division-2019-2020-Even/Repo-12/blob/master/Concept%204.jpeg)
 
 
