@@ -6,4 +6,4 @@
 |4|Conveyor belt|Rubber sheet|60 cm length and 5 cm width|3|Stitching|
 |5|Dispensing section|Acrylic sheet|High strength,(30*30)|1|Cutting|
 |6|Display| | |1| |
-|7|Buttons| | |5| |
+|7|Buttons| | |8| |
