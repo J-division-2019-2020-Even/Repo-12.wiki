@@ -7,3 +7,4 @@
 |5|Dispensing section|Acrylic sheet|High strength,(30*30)|1|Cutting|
 |6|Display| | |1| |
 |7|Buttons| | |8| |
+|8|microcontroller|arduino mega|AT2560|1|
