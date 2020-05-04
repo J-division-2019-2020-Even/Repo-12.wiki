@@ -1,1 +1,1 @@
-The link to view circuit simulation of our project:  https://www.tinkercad.com/things/0arW52OjuZV-fantabulous-lahdi/editel?tenant=circuits?sharecode=JtxrxU_2q2LanHWwcxSMO5_w_hTP8NDGYo1L31gdqZE 
+The link to view circuit simulation of our project:  https://www.tinkercad.com/things/0arW52OjuZV-fantabulous-lahdi/editel
